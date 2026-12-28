@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#31)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.15.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#31](https://github.com/hausgold/keyless/pull/31))
 
 ### 2.14.0 (26 December 2026)
 

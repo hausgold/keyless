@@ -3,7 +3,7 @@
 # The gem version details.
 module Keyless
   # The version of the +keyless+ gem
-  VERSION = '2.14.0'
+  VERSION = '2.15.0'
 
   class << self
     # Returns the version of gem as a string.
